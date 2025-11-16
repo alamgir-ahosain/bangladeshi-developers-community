@@ -25,6 +25,14 @@ A community-driven list of **Bangladeshi developers** designed to help everyone 
 - **Additional Links**: [Medium](https://medium.com/@alamgir.ahosain)
  <br><br>
 
-
+##  2.  Md. Shafi Mahmud
+- **Email**: shafi.msm1999@gmail.com  
+- **LinkedIn**: https://www.linkedin.com/in/md-shafi-mahmud/
+- **GitHub**: https://github.com/shafi21001
+- **Portfolio / Personal Website**: https://shafi21001.github.io/
+- **Technologies**: C++, Java, Python
+- **Short Description**: Final year ICT student software engineering and competitive programming.
+- **Additional Links**: https://easypeasyroutine.netlify.app/
+<br><br>
 
 ---
